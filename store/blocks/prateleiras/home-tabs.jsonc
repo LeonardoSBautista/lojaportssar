@@ -1,0 +1,212 @@
+{
+  "tab-layout#home-tabs": {
+    "children": ["tab-list#home", "tab-content#home"],
+    "props": {
+      "blockClass": ["prateleiras-home", "tabs-shelf"],
+      "defaultActiveTabId": "prateleira1"
+    }
+  },
+  "tab-list#home": {
+    "children": ["slider-layout#tabs"]
+  },
+  "slider-layout#tabs": {
+    "children": [
+      "tab-list.item#prateleira1",
+      "tab-list.item#prateleira2",
+      "tab-list.item#prateleira3"
+    ],
+    "props": {
+      "itemsPerPage": {
+        "desktop": 3,
+        "tablet": 3,
+        "phone": 3
+      },
+      "infinite": true,
+      "fullWidth": true,
+      "blockClass": "shelf-tabs",
+      "showNavigationArrows": "desktopOnly",
+      "showPaginationDots": "never",
+      "centerMode": {
+        "desktop": "disabled",
+        "mobile": "to-the-left"
+      },
+      "centerModeSlidesGap": "10"
+    }
+  },
+  "tab-list.item#prateleira1": {
+    "props": {
+      "tabId": "prateleira1",
+      "label": "Bolsas e Mochilas",
+      "defaultActiveTab": true
+    }
+  },
+  "tab-list.item#prateleira2": {
+    "props": {
+      "tabId": "prateleira2",
+      "label": "Iluminação"
+    }
+  },
+  "tab-list.item#prateleira3": {
+    "props": {
+      "tabId": "prateleira3",
+      "label": "Acessórios"
+    }
+  },
+
+  "tab-content#home": {
+    "children": [
+      "tab-content.item#prateleira1",
+      "tab-content.item#prateleira2",
+      "tab-content.item#prateleira3"
+    ]
+  },
+  "tab-content.item#prateleira1": {
+    "children": ["flex-layout.row#shelf-tab-1"],
+    "props": {
+      "tabId": "prateleira1",
+      "itemsPerPage": {
+        "desktop": 4,
+        "tablet": 4,
+        "phone": 2
+      }
+    }
+  },
+  "tab-content.item#prateleira2": {
+    "children": ["flex-layout.row#shelf-tab-2"],
+    "props": {
+      "tabId": "prateleira2",
+      "itemsPerPage": {
+        "desktop": 4,
+        "tablet": 4,
+        "phone": 2
+      }
+    }
+  },
+  "tab-content.item#prateleira3": {
+    "children": ["flex-layout.row#shelf-tab-3"],
+    "props": {
+      "tabId": "prateleira3",
+      "itemsPerPage": {
+        "desktop": 4,
+        "tablet": 4,
+        "phone": 2
+      }
+    }
+  },
+  "flex-layout.row#shelf-tab-1": {
+    "children": [
+      "flex-layout.col#shelf-tab-1"
+    ],
+    "props": {
+      "blockClass": [
+        "home-shelf",
+        "prateleira-tab"
+      ]
+    }
+  },
+
+
+
+  "flex-layout.col#shelf-tab-1": {
+    "children": [
+      "flex-layout.row#shelf-tab-1-content"
+    ],
+    "props": {
+      "blockClass": ["prateleira-wrapper", "slider-prateleira"],
+      "width": "100%"
+    }
+  },
+
+  "flex-layout.row#shelf-tab-1-content": {
+    "children": ["list-context.product-list#shelf-tab-1"]
+  },
+
+  "list-context.product-list#shelf-tab-1": {
+    "blocks": ["product-summary.shelf"],
+    "children": ["slider-layout#demo-products-tabs"],
+    "props": {
+      "orderBy": "OrderByTopSaleDESC",
+      "category": "1"
+    }
+  },
+
+  "flex-layout.row#shelf-tab-2": {
+    "children": [
+      "flex-layout.col#shelf-tab-2"
+    ],
+    "props": {
+      "blockClass": [
+        "home-shelf",
+        "prateleira-tab"
+      ]
+    }
+  },
+  "flex-layout.col#shelf-tab-2": {
+    "children": [
+      "flex-layout.row#shelf-tab-2-content"
+    ],
+    "props": {
+      "blockClass": ["prateleira-wrapper", "slider-prateleira"],
+      "width": "100%"
+    }
+  },
+
+  "flex-layout.row#shelf-tab-2-content": {
+    "children": ["list-context.product-list#shelf-tab-2"]
+  },
+  "list-context.product-list#shelf-tab-2": {
+    "blocks": ["product-summary.shelf"],
+    "children": ["slider-layout#demo-products-tabs"],
+    "props": {
+      "orderBy": "OrderByTopSaleDESC",
+      "category": "1"
+    }
+  },
+
+
+  "flex-layout.row#shelf-tab-3": {
+    "children": [
+      "flex-layout.col#shelf-tab-3"
+    ],
+    "props": {
+      "blockClass": [
+        "home-shelf",
+        "prateleira-tab"
+      ]
+    }
+  },
+  "flex-layout.col#shelf-tab-3": {
+    "children": [
+      "flex-layout.row#shelf-tab-3-content"
+    ],
+    "props": {
+      "blockClass": ["prateleira-wrapper", "slider-prateleira"],
+      "width": "100%"
+    }
+  },
+
+  "flex-layout.row#shelf-tab-3-content": {
+    "children": ["list-context.product-list#shelf-tab-3"]
+  },
+  "list-context.product-list#shelf-tab-3": {
+    "blocks": ["product-summary.shelf"],
+    "children": ["slider-layout#demo-products-tabs"],
+    "props": {
+      "orderBy": "OrderByTopSaleDESC",
+      "category": "1"
+    }
+  },
+
+  "slider-layout#demo-products-tabs": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 4,
+        "tablet": 4,
+        "phone": 2
+      },
+      "infinite": true,
+      "fullWidth": false,
+      "blockClass": ["shelf", "shelf-tab"]
+    }
+  }
+}

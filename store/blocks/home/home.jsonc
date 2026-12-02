@@ -7,7 +7,8 @@
       "flex-layout.row#minibanners",
       "flex-layout.row#shelf-1",
       "flex-layout.row#marcas",
-      "flex-layout.row#shelf-2",
+      "flex-layout.row#shelf-tabs",
+      // "flex-layout.row#shelf-2",
       "flex-layout.row#bannerduplo",
       "flex-layout.row#shelf-3",
       "flex-layout.row#sobre",
@@ -533,6 +534,83 @@
       "infinite": true,
       "fullWidth": false,
       "blockClass": "shelf"
+    }
+  },
+
+
+
+
+  //TABS SHELF
+
+
+
+  "flex-layout.row#subtitle-row-shelf-tabs": {
+    "children": ["rich-text#shelf-tabs-subtitle"],
+    "props": {
+      "blockClass": "title-row"
+    }
+  },
+
+  "rich-text#shelf-tabs-subtitle": {
+    "props": {
+      "text": "PROTEÇÃO, LUZ E PRATICIDADE",
+      "blockClass": "shelfTitle-subtitle"
+    }
+  },
+
+  "flex-layout.row#title-row-shelf-tabs": {
+    "children": ["rich-text#shelf-tabs-title"],
+    "props": {
+      "blockClass": "title-row"
+    }
+  },
+
+  "rich-text#shelf-tabs-title": {
+    "props": {
+      "text": "Complete seu kit de fotografia",
+      "blockClass": "shelfTitle-bold"
+    }
+  },
+
+  "flex-layout.row#shelf-tabs": {
+    "children": ["flex-layout.col#shelf-tabs"]
+  },
+
+  "flex-layout.col#shelf-tabs": {
+    "children": ["flex-layout.row#subtitle-row-shelf-tabs", "flex-layout.row#title-row-shelf-tabs", "flex-layout.row#tab-content"],
+    "props": {
+      "blockClass": "shelf-1-col"
+    }
+  },
+
+    "flex-layout.row#tab-content": {
+    "children": ["flex-layout.col#tab-column"],
+    "props": {
+      "blockClass": "home-tabs"
+    }
+  },
+
+  "flex-layout.col#tab-column": {
+    "children": ["flex-layout.row#content-row-tabs"],
+    "props": {
+      "blockClass": "tab-column"
+    }
+  },
+  "rich-text#shelf-tabs": {
+    "props": {
+      "textAlignment": "LEFT",
+      "textPosition": "LEFT",
+      "text": "Qual é o Seu Estilo?",
+      "textColor": "c-on-emphasis",
+      "font": "t-heading-5",
+      "blockClass": "shelf-title"
+    }
+  },
+
+  "flex-layout.row#content-row-tabs": {
+    "children": ["tab-layout#home-tabs"],
+    "props": {
+      "blockClass": "content-row-tabs"
     }
   },
 
