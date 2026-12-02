@@ -21,10 +21,10 @@
         "tablet": 3,
         "phone": 3
       },
-      "infinite": true,
+      "infinite": false,
       "fullWidth": true,
       "blockClass": "shelf-tabs",
-      "showNavigationArrows": "desktopOnly",
+      "showNavigationArrows": "never",
       "showPaginationDots": "never",
       "centerMode": {
         "desktop": "disabled",
